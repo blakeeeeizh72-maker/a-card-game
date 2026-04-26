@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3f2e66"/>
+      <stop offset="1" stop-color="#e07ac4"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" rx="24" fill="url(#bg)"/>
+  <circle cx="150" cy="155" r="90" fill="#ffe6f0"/>
+  <path d="M53 172q97-145 194 0v102H53z" fill="#c65ab1"/>
+  <ellipse cx="118" cy="160" rx="10" ry="12" fill="#482b5e"/>
+  <ellipse cx="182" cy="160" rx="10" ry="12" fill="#482b5e"/>
+  <path d="M120 210q30 24 60 0" stroke="#aa4d86" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M94 260q56 42 112 0v90H94z" fill="#fbecf7"/>
+  <text x="24" y="46" font-size="28" fill="#fff" font-family="Verdana">Yuki</text>
+</svg>

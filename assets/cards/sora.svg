@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#005f87"/>
+      <stop offset="1" stop-color="#4bc0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" rx="24" fill="url(#bg)"/>
+  <circle cx="150" cy="155" r="90" fill="#ffe7d9"/>
+  <path d="M48 170q102-135 204 0v104H48z" fill="#35a8f7"/>
+  <ellipse cx="118" cy="160" rx="10" ry="12" fill="#27376d"/>
+  <ellipse cx="182" cy="160" rx="10" ry="12" fill="#27376d"/>
+  <path d="M122 208q28 18 56 0" stroke="#d66e8a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M90 260q60 45 120 0v90H90z" fill="#f7fbff"/>
+  <text x="24" y="46" font-size="28" fill="#fff" font-family="Verdana">Sora</text>
+</svg>
